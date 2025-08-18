@@ -2,7 +2,7 @@
 
 export OLLAMA_HOST=0.0.0.0
 export OLLAMA_ORIGINS="*"
-export OLLAMA_MODELS=~/development/llama
+export OLLAMA_MODELS=~/development/models
 
 # windows stuff 
 
@@ -14,4 +14,4 @@ netsh interface portproxy add v4tov4 listenport=11434 listenaddress=0.0.0.0 conn
 -- to view 
 netsh interface portproxy show all
 
-there is an ollama firewall outbound rule btw
+there is an ollama firewall outbound rule btw.
